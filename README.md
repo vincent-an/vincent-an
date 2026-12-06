@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=170&section=header&text=Jeongsu%20An&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring%20Boot&descSize=18&descAlignY=60" width="100%" alt="header"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=170&section=header&text=Jungsoo%20An&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring%20Boot&descSize=18&descAlignY=60" width="100%" alt="header"/>
 
 ### 현장에서 문제를 찾고 측정으로 원인을 고치는 백엔드 개발자 안정수입니다
 
