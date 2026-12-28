@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e3a8a,100:3b82f6&height=170&section=header&text=Jungsoo%20An&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Backend%20Developer%20%C2%B7%20Java%20%2F%20Spring%20Boot&descSize=18&descAlignY=60" width="100%" alt="header"/>
 
-### 현장에서 문제를 찾고 측정으로 원인을 고치는 백엔드 개발자 안정수입니다
+### 현장에서 문제를 찾고 측정으로 원인을 해결하는 백엔드 개발자 안정수입니다
 
 학원에서 겪은 좌석 예약 문제를 직접 제안해 서비스로 만들었고, **지금도 매주 학생 50~70명이 쓰는 서비스를 운영**하고 있습니다.<br>
 팀 프로젝트에서는 병목을 k6로 측정해 고치고 AWS 배포 파이프라인과 모니터링을 직접 구성했습니다.
